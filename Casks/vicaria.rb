@@ -1,9 +1,9 @@
 cask "vicaria" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.2.2"
-  sha256 arm:   "bef0d6be993115f900b5b14ed0a5cc77e3049c83baf4dd9773cef34d17594047",
-         intel: "5ae3fc8160ab58c427384c81d74f6b1aab271864a27be3a23d0b82930cf0717d"
+  version "1.2.3"
+  sha256 arm:   "699c9e2970689fa91a60d3725448ac62b2b78f8ea7305051e8213b57eaca49a6",
+         intel: "c8e9c07726e3034f50e3a65d72a8ff820c3ea1e1fa4b7783490e683e559c22d6"
 
   url "https://github.com/luisfpal/vicaria/releases/download/v#{version}/Vicaria_#{version}_#{arch}.dmg"
   name "Vicaria"
