@@ -1,9 +1,9 @@
 cask "vicaria" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "1.2.4"
-  sha256 arm:   "5ac6750eb3b4f20219f50b67a9729abeeab319cd1a0666ac11caa5462c9f57d0",
-         intel: "022c762559698c82c859e1ed29c9d2a3daed3598949ed0f1931b81b7e035ee90"
+  version "1.2.7"
+  sha256 arm:   "cb54f5d3f6ffa2baf62af0fc697698d474a18359ab97758aaecd50ea4ef3aa91",
+         intel: "bf2f277e4025b89444ed9672d164901b2cbec88dd92d4b124e4e2228796d5943"
 
   url "https://github.com/luisfpal/vicaria/releases/download/v#{version}/Vicaria-Mac-#{arch}.dmg"
   name "Vicaria"
