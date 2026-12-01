@@ -1,21 +1,25 @@
 cask "vicaria" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "1.2.8"
-  sha256 arm:   "aeb620d26acd0beac9647ff6e9d94cc9de072bc829a383b0a1070ab122e464cb",
-         intel: "0573f69be8c698000fc47be56502f9258f10dfe88319cf66043aa2d1f07157ec"
+  version "1.2.9"
+  sha256 arm:   "6d8887b186994770f0a4a7c0094e8875f3fadf336cca3ef97dd69009b661b91a",
+         intel: "229ca995a76b18a8d07bbb607f8983e81ac180b45abb9666f5d7b56ceffd44c8"
 
   url "https://github.com/luisfpal/vicaria/releases/download/v#{version}/Vicaria-Mac-#{arch}.dmg"
   name "Vicaria"
-  desc "Local-first book and essay reader with AI explanations, offline audio, and sync"
+  desc "Read a book, ask it anything, keep what it taught you"
   homepage "https://github.com/luisfpal/vicaria"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
 
   app "Vicaria.app"
 
   postflight do
     system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Vicaria.app"],
-                   sudo: false
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Vicaria.app"]
   end
 
   zap trash: [
