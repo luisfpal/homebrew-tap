@@ -1,13 +1,13 @@
 cask "vicaria" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "1.0.0"
-  sha256 arm:   "048b5dc6fd4156e887725fb7a6cca95a9fe1bf0a365c7086b1499403913e07dd",
-         intel: "3421311db3c9dc1ef663055b03cc0ea9629d1821991dd2fac0d9e2143eb115d4"
+  version "1.0.1"
+  sha256 arm:   "62832eb343c9d801e66ccf2575a6e004547c17a2d64d76c8d70b910fdf6516f0",
+         intel: "5ad1bc2212483a0d49e0a16bfbdeecb4ab7c277d63160a5c0f2980ff0c6727ba"
 
   url "https://github.com/luisfpal/vicaria/releases/download/v#{version}/Vicaria-Mac-#{arch}.dmg"
   name "Vicaria"
-  desc "Read a book, ask it anything, keep what it taught you"
+  desc "Reader for books and articles that reads aloud and answers from the text"
   homepage "https://github.com/luisfpal/vicaria"
 
   livecheck do
